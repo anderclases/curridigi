@@ -23,9 +23,9 @@ body {
 .header-container {
     max-width: 900px;
     width: 100%;
-    margin-bottom: 20px;
+    margin: 0 auto 20px auto; /* Centra el bloque .header-container horizontalmente */
     display: flex;
-    justify-content: space-between;
+    justify-content: center;  /* Centra los elementos hijos dentro del contenedor */
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
