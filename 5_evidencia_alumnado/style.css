@@ -1,0 +1,215 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --bg-body: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --border-color: #e2e8f0;
+    --accent-bg: #eff6ff;
+    --accent-border: #3b82f6;
+    --success-bg: #f0fdf4;
+    --success-border: #22c55e;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.65;
+    padding-bottom: 3rem;
+}
+
+/* Cabecera */
+.header-container {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header-container h1 {
+    font-size: 1.5rem;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.75rem;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 0.5rem 1.1rem;
+    background-color: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--accent-bg);
+}
+
+.btn-secondary {
+    background-color: #64748b;
+}
+
+.btn-secondary:hover {
+    background-color: #475569;
+}
+
+/* Contenedor Principal */
+.content-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Caja de Enunciado */
+.enunciado-ejercicio {
+    background-color: var(--accent-bg);
+    border-left: 5px solid var(--accent-border);
+    padding: 1.5rem 2rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 2rem;
+}
+
+.enunciado-ejercicio h3 {
+    color: var(--primary-dark);
+    margin-bottom: 0.75rem;
+}
+
+.enunciado-ejercicio p,
+.enunciado-ejercicio ul {
+    margin-bottom: 0.75rem;
+}
+
+.enunciado-ejercicio ul {
+    padding-left: 1.5rem;
+}
+
+.indicadores-logro {
+    background-color: var(--success-bg);
+    border-left: 4px solid var(--success-border);
+    padding: 0.9rem 1.25rem;
+    margin-top: 1rem;
+    border-radius: 0 6px 6px 0;
+}
+
+/* Tarjeta de Contenido */
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 2.25rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    font-size: 1.45rem;
+    color: var(--text-main);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    color: var(--primary);
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card p {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+.card ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1.25rem;
+    color: var(--text-muted);
+}
+
+.card li {
+    margin-bottom: 0.5rem;
+}
+
+strong {
+    color: var(--text-main);
+}
+
+/* Imágenes */
+.img-container {
+    margin: 1.5rem 0;
+    text-align: center;
+    background-color: #f1f5f9;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px dashed #cbd5e1;
+}
+
+.img-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+.img-guide {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-style: italic;
+    margin-top: 0.6rem;
+    margin-bottom: 0 !important;
+}
+
+/* Navegación inferior */
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 1.5rem;
+    }
+
+    .header-container {
+        padding: 1rem;
+    }
+}
